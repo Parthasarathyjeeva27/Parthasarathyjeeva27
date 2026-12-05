@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Hi! I'm Parthasarathyjeeva - AI/ML Engineer" width="100%">
+</p>
 <p align="center">
   <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" height="36">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" title="PyTorch" height="36">&nbsp;&nbsp;
