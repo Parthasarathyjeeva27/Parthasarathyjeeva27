@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 280" width="1040" height="280" role="img" aria-labelledby="t d">
+  <title id="t">Hi! I'm Parthasarathyjeeva - AI/ML Engineer</title>
+  <desc id="d">The name Parthasarathyjeeva drawn in custom monoline letters. Every P and a holds a tiny smiling face made of two dots and a curved line.</desc>
+
+  <defs>
+    <g id="face">
+      <circle cx="-6.5" cy="-3.5" r="2.6" fill="#050505" stroke="none"/>
+      <circle cx="6.5" cy="-3.5" r="2.6" fill="#050505" stroke="none"/>
+      <path d="M-7.5 5 Q0 13 7.5 5" fill="none" stroke="#050505" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <g id="gP">
+      <path d="M9 -83.5 H30 A19.5 19.5 0 0 1 30 -44.5 H9 Z" fill="#22D3EE" stroke="none"/>
+      <path d="M4.5 0 V-88 H30 A24 24 0 0 1 30 -40 H4.5"/>
+      <use href="#face" x="29" y="-64"/>
+    </g>
+    <g id="ga">
+      <circle cx="28" cy="-28" r="20" fill="#22D3EE" stroke="none"/>
+      <circle cx="28" cy="-28" r="24"/>
+      <path d="M52 -52 V0"/>
+      <use href="#face" x="28" y="-28"/>
+    </g>
+    <g id="gr"><path d="M4.5 0 V-52 M4.5 -30 C4.5 -46 16 -52 30 -50"/></g>
+    <g id="gt"><path d="M18 -78 V-16 C18 -4 26 0 36 -2 M4 -52 H34"/></g>
+    <g id="gh"><path d="M4.5 0 V-88 M4.5 -34 C4.5 -50 16 -56 28 -56 C40 -56 47 -48 47 -34 V0"/></g>
+    <g id="gs"><path d="M42 -44 C38 -52 30 -56 22 -56 C10 -56 4 -49 4 -42 C4 -33 12 -30 24 -28 C36 -26 44 -22 44 -13 C44 -5 36 0 24 0 C14 0 6 -4 2 -12"/></g>
+    <g id="gy"><path d="M3 -56 L26 0 M49 -56 L14 28"/></g>
+    <g id="gj">
+      <path d="M20 -52 V14 C20 26 12 30 2 28"/>
+      <circle cx="20" cy="-78" r="5.5" fill="#E6EDF3" stroke="none"/>
+    </g>
+    <g id="ge"><path d="M4 -28 H52 A24 24 0 1 0 46.4 -12.6"/></g>
+    <g id="gv"><path d="M3 -56 L26 0 L49 -56"/></g>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1039" height="279" rx="18" fill="#0D1117" stroke="#30363D"/>
+
+  <text x="35" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#8B949E">Hi! I'm</text>
+
+  <g transform="translate(35 170)" fill="none" stroke="#E6EDF3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#gP" x="0"/>
+    <use href="#ga" x="60"/>
+    <use href="#gr" x="124"/>
+    <use href="#gt" x="164"/>
+    <use href="#gh" x="206"/>
+    <use href="#ga" x="264"/>
+    <use href="#gs" x="328"/>
+    <use href="#ga" x="378"/>
+    <use href="#gr" x="442"/>
+    <use href="#ga" x="482"/>
+    <use href="#gt" x="546"/>
+    <use href="#gh" x="588"/>
+    <use href="#gy" x="646"/>
+    <use href="#gj" x="700"/>
+    <use href="#ge" x="730"/>
+    <use href="#ge" x="794"/>
+    <use href="#gv" x="858"/>
+    <use href="#ga" x="912"/>
+  </g>
+
+  <line x1="35" y1="222" x2="1005" y2="222" stroke="#30363D" stroke-width="1"/>
+  <text x="35" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="6" fill="#22D3EE">AI / ML ENGINEER</text>
+  <text x="1005" y="254" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#6E7681">Applied AI &#183; Generative AI &#183; LLM Systems</text>
+</svg>
