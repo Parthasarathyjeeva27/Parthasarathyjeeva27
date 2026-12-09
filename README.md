@@ -86,8 +86,7 @@ Grades answer sheets against rubrics and explains each mark with evidence.
 
 <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" height="24">
 <br>
-<img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" height="24">
-<br>
+
 <a href="https://github.com/Parthasarathyjeeva27/ai-exam-evaluator"><img src="https://cdn.simpleicons.org/github/8B949E" alt="" height="16"> View repository</a>
 
 </td>
